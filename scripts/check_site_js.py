@@ -16,3 +16,5 @@ if p.returncode:
     print(p.stderr,file=sys.stderr)
     raise SystemExit(p.returncode)
 print("Embedded site JavaScript syntax passed.")
+subprocess.run(["node", "scripts/test_risk.cjs"], check=True)
+
